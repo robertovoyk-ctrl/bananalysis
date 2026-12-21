@@ -1,0 +1,118 @@
+{
+ "n": 100000,
+ "wins": {
+  "stem": 28890.0,
+  "bottom": 56454.5,
+  "twist": 0.0,
+  "knife": 14655.499999999998
+ },
+ "last": {
+  "stem": 11.333333333333332,
+  "bottom": 7.5,
+  "twist": 91474.33333333334,
+  "knife": 8506.833333333332
+ },
+ "mean_rank": {
+  "stem": 6.7793,
+  "bottom": 5.90492,
+  "twist": 9.73872,
+  "knife": 7.57706
+ },
+ "metric_wins": {
+  "open_force_N": {
+   "stem": 100000.0,
+   "bottom": 0.0,
+   "twist": 0.0,
+   "knife": 0.0
+  },
+  "pulp_indent_mm": {
+   "stem": 9064.0,
+   "bottom": 10619.0,
+   "twist": 69403.0,
+   "knife": 10914.0
+  },
+  "peel_tears": {
+   "stem": 838.3333333333333,
+   "bottom": 76332.33333333333,
+   "twist": 0.0,
+   "knife": 22829.333333333332
+  }
+ },
+ "median": {
+  "stem": {
+   "open_force_N": 3.179713726043701,
+   "pulp_indent_mm": 1.2439091205596924,
+   "peel_tears": 4.0,
+   "clean_release_pct": 82.95455169677734,
+   "pulp_fractures": 0.0
+  },
+  "bottom": {
+   "open_force_N": 15.714820861816406,
+   "pulp_indent_mm": 1.1486740112304688,
+   "peel_tears": 0.0,
+   "clean_release_pct": 86.36363983154297,
+   "pulp_fractures": 0.0
+  },
+  "twist": {
+   "open_force_N": 67.645751953125,
+   "pulp_indent_mm": 1.0172593593597412,
+   "peel_tears": 21.0,
+   "clean_release_pct": 100.0,
+   "pulp_fractures": 0.0
+  },
+  "knife": {
+   "open_force_N": 30.643924713134766,
+   "pulp_indent_mm": 1.2013638019561768,
+   "peel_tears": 1.0,
+   "clean_release_pct": 100.0,
+   "pulp_fractures": 0.0
+  }
+ },
+ "p10": {
+  "stem": {
+   "open_force_N": 2.4508144855499268,
+   "pulp_indent_mm": 0.5956845283508301,
+   "peel_tears": 2.0
+  },
+  "bottom": {
+   "open_force_N": 12.028870582580566,
+   "pulp_indent_mm": 0.5996856689453125,
+   "peel_tears": 0.0
+  },
+  "twist": {
+   "open_force_N": 45.62679672241211,
+   "pulp_indent_mm": 0.5303915739059448,
+   "peel_tears": 19.0
+  },
+  "knife": {
+   "open_force_N": 23.152334213256836,
+   "pulp_indent_mm": 0.5926516652107239,
+   "peel_tears": 0.0
+  }
+ },
+ "p90": {
+  "stem": {
+   "open_force_N": 4.164782524108887,
+   "pulp_indent_mm": 2.752511501312256,
+   "peel_tears": 6.0
+  },
+  "bottom": {
+   "open_force_N": 21.133878707885742,
+   "pulp_indent_mm": 2.8433306217193604,
+   "peel_tears": 0.0
+  },
+  "twist": {
+   "open_force_N": 104.19559478759766,
+   "pulp_indent_mm": 2.5527608394622803,
+   "peel_tears": 23.0
+  },
+  "knife": {
+   "open_force_N": 39.80863952636719,
+   "pulp_indent_mm": 2.5853796005249023,
+   "peel_tears": 4.0
+  }
+ },
+ "gpu": "NVIDIA A100-SXM4-40GB",
+ "batch": 10000,
+ "model_steps": 32000
+}
